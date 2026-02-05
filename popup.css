@@ -1,0 +1,127 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-width: 320px;
+}
+
+.container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  color: #94a3b8;
+}
+
+.card {
+  background: #111827;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #1f2937;
+}
+
+.label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 11px;
+  color: #94a3b8;
+  margin: 0 0 4px;
+}
+
+.title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.price {
+  margin: 4px 0 0;
+  color: #a5b4fc;
+}
+
+.primary {
+  background: #6366f1;
+  border: none;
+  color: #ffffff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status {
+  margin: 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.results h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.results ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result {
+  background: #0b1220;
+  border: 1px solid #1f2937;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.result a {
+  color: #93c5fd;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.result p {
+  margin: 0;
+  font-size: 12px;
+  color: #cbd5f5;
+}
+
+.badge {
+  align-self: flex-start;
+  background: #22c55e;
+  color: #0f172a;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
