@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BetterDeal</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>BetterDeal</h1>
+        <p class="subtitle">Find better prices without store APIs.</p>
+      </header>
+      <section class="card">
+        <div class="product-info">
+          <p class="label">Current page</p>
+          <p id="productTitle" class="title">Ready to scan.</p>
+          <p id="productPrice" class="price">Price: unknown</p>
+        </div>
+        <button id="scanBtn" class="primary">Find better deals</button>
+        <p id="status" class="status">Click to scan DuckDuckGo results.</p>
+      </section>
+      <section class="results">
+        <h2>Top results</h2>
+        <ul id="resultsList"></ul>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
